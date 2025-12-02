@@ -1,0 +1,7 @@
+const modelExp = `
+  <p>Below is the 3D model of the area, generated using machine learning on geophysical inversion
+ models. Red represents iron formations, blue shows gabbro, and the remaining regions are 
+ sediments</p>
+`;
+
+export default modelExp;

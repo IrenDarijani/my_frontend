@@ -1,0 +1,7 @@
+const mapExp = `
+  <p>This 2D map was created by applying machine learning methods to the geophysical data. 
+Red areas indicate iron formations, blue areas show gabbro, and the remaining regions 
+represent sediments.</p>
+`;
+
+export default mapExp;
